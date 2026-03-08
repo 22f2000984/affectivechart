@@ -1,0 +1,7 @@
+{
+  "prompt": "A striking conceptual data visualization of global carbon inequality: a gigantic factory chimney shaped like a towering mountain pouring thick black smoke into the sky, casting a massive shadow across a landscape of small quiet villages and green fields. The villagers look tiny compared to the industrial smoke mountain, symbolizing the unequal burden of carbon emissions. Dramatic lighting, cinematic contrast, editorial magazine cover illustration, powerful environmental storytelling, emotional impact, ultra detailed, single frame composition, no charts, no text, no labels.",
+  "model": "DALL·E 3",
+  "dataset_name": "Global CO2 Emissions Dataset",
+  "dataset_url": "https://ourworldindata.org/co2-emissions",
+  "insight": "A small number of wealthy countries produce a disproportionate share of global CO2 emissions."
+}
